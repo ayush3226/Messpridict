@@ -1,0 +1,6 @@
+{
+  "name": "MessPredict AI",
+  "description": "Multi-tenant Mess and Canteen Data Analysis SaaS platform for daily demand prediction, waste reduction, and subscription management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
